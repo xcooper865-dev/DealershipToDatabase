@@ -6,7 +6,7 @@ public class Dealership {
     private String phone;
     private ArrayList<Vehicle> inventory; // List of all vehicles in the dealership
 
-    public Dealership(String name, String address, String phone) { // create a new dealership with name address phone
+    public Dealership(int dealershipID, String name, String address, String phone) { // create a new dealership with name address phone
         this.name = name;
         this.address = address;
         this.phone = phone;

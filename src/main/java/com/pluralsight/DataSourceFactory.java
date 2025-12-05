@@ -6,7 +6,7 @@ import org.apache.commons.dbcp2.DataSourceConnectionFactory;
 public class DataSourceFactory {
 
     private static final String URL = "jdbc:mysql://localhost:3306/cardealershipdatabase";
-    private static final String Username = "Root";
+    private static final String Username = "root";
     private static final String Password = "Omarxai1$";
 
     private static BasicDataSource dataSource;
@@ -18,6 +18,7 @@ public class DataSourceFactory {
             dataSource.setUsername(Username);
             dataSource.setPassword(Password);
             dataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
+            System.out.println("driver loaded ok");
             dataSource.setInitialSize(2);
             dataSource.setMaxTotal(10);
             dataSource.setMinIdle(1);
